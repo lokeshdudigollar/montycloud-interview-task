@@ -6,6 +6,7 @@ This project implements a scalable, serverless image management service using:
 - API Gateway (HTTP interface)
 - DynamoDB (metadata store)
 - S3 (object storage)
+and tested using LocalStack
 
 The system supports:
 ```
